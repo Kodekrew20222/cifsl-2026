@@ -115,14 +115,92 @@
             <!-- <h1>Grow Your <span class="ve-highlight">Wealth</span><br>With Confidence</h1> -->
             <p>Corporate International Financial Services Limited (CIFSL) prides itself on having an outstanding team and an advisory board comprised of highly skilled professionals from a wide array of industries. These experts bring rich experience from sectors such as banking, real estate, green energy, and various other sectors. Established in 1995, CIFSL is a Category-I NBFC that specializes in asset-backed lending. The company is strategically expanding its loan portfolio into vibrant sectors like green energy, fintech, education and hospitality Pan India.</p>
             <div class="row my-3">
-                <div class="col-md-6">
+                <div class="col-md-12">
                     <h3 class="text-white m-0">₹ 1200 cr</h3>
             <p >Assets Under Management</p>
                 </div>
-                <div class="col-md-6 to-end">
+                <div class="col-md-12 mt-4">
                     <div class="ve-hero-btns">
-                <a href="services.html" class="ve-btn-primary">Explore Services</a>
+                        <a href="#" class="ve-btn-primary enquire-btn" id="openModalBtn">Enquire Now</a>
+                    </div>
+                </div>
             </div>
+
+            <!-- Modal -->
+            <div id="enquiryModal" class="modal-backdrop">
+                <!-- Modal Content Box -->
+                <div class="modal-content">
+                    <!-- Close Button -->
+                    <span class="close-modal-btn" id="closeModalBtn">&times;</span>
+                    
+                    <div class="modal-header">
+                        <h2>Enquiry Form</h2>
+                        <p>Please fill out the details below, and our team will get back to you shortly.</p>
+                    </div>
+
+                    <form id="enquiryForm">
+                        <!-- Name Fields (Row) -->
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="firstName">First Name *</label>
+                                <input type="text" id="firstName" name="firstName" required placeholder="John">
+                            </div>
+                            <div class="form-group">
+                                <label for="lastName">Surname *</label>
+                                <input type="text" id="lastName" name="lastName" required placeholder="Doe">
+                            </div>
+                        </div>
+
+                        <!-- Contact Fields (Row) -->
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="email">Email Address *</label>
+                                <input type="email" id="email" name="email" required placeholder="john.doe@example.com">
+                            </div>
+                            <div class="form-group">
+                                <label for="mobile">Mobile Number <span class="optional">(Optional)</span></label>
+                                <input type="tel" id="mobile" name="mobile" placeholder="+1 234 567 890">
+                            </div>
+                        </div>
+
+                        <!-- Dropdowns (Row) -->
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="solutions">Solutions *</label>
+                                <select id="solutions" name="solutions" required>
+                                    <option value="" disabled selected>Select a Solution</option>
+                                    <option value="Mergers & Acquisitions Consulting">Mergers & Acquisitions Consulting</option>
+                                    <option value="Investment Banking">Investment Banking</option>
+                                    <option value="Real Estate Syndication">Real Estate Syndication</option>
+                                    <option value="Financial & Strategic Advisory">Financial & Strategic Advisory</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="sector">Focused Sector *</label>
+                                <select id="sector" name="sector" required>
+                                    <option value="" disabled selected>Select a Sector</option>
+                                    <option value="Green Energy">Green Energy</option>
+                                    <option value="Healthcare">Healthcare</option>
+                                    <option value="Hospitality">Hospitality</option>
+                                    <option value="Real Estate">Real Estate</option>
+                                    <option value="Technology">Technology</option>
+                                    <option value="Manufacturing">Manufacturing</option>
+                                    <option value="AI-Ventures">AI-Ventures</option>
+                                    <option value="Education">Education</option>
+                                    <option value="Film Financing">Film Financing</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <!-- Message Box -->
+                        <div class="form-group full-width">
+                            <label for="message">Your Message</label>
+                            <textarea id="message" name="message" rows="4" placeholder="Tell us more about your requirements..."></textarea>
+                        </div>
+
+                        <!-- Submit Button -->
+                        <button type="submit" class="submit-btn">Submit Enquiry</button>
+                    </form>
                 </div>
             </div>
             
@@ -546,5 +624,8 @@
     <script src="js/plugins/plugins.js"></script>
     <script src="js/active.js"></script>
     <script src="js/vaultedge.js"></script>
+    <script src="js/form.js
+    
+    "></script>
 </body>
 </html>
