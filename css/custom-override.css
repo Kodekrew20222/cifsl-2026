@@ -701,9 +701,9 @@ body { padding-top:0; }
 
 /* Team Cards */
 .ve-team-section { background:var(--ve-light); }
-.ve-team-card { background:#fff; border-radius:var(--ve-radius); overflow:hidden; border:1px solid var(--ve-border); transition:var(--ve-trans); margin-bottom:28px; }
+.ve-team-card { background:#fff; border-radius:var(--ve-radius); overflow:hidden; transition:var(--ve-trans); margin-bottom:28px; }
 .ve-team-card:hover { transform:translateY(-5px); box-shadow:var(--ve-shadow); }
-.ve-team-img { height:260px; background-size:cover; background-position:center top; }
+.ve-team-img { height:25rem; background-size:cover; background-position:center top; }
 .ve-team-info { padding:22px; text-align:center; }
 .ve-team-info h5 { font-size:17px; font-weight:800; color:var(--ve-dark); margin-bottom:4px; }
 .ve-team-info span { font-size:13px; color:var(--ve-text); display:block; margin-bottom:14px; }
