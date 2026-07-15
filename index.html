@@ -245,7 +245,7 @@
     </section>
 
     <!-- ===== MARQUEE TRUST BAR ===== -->
-    <div class="ve-trust-bar">
+    <div class="ve-trust-bar d-none">
         <div class="ve-trust-inner">
             <span><i class="fa fa-shield"></i> Bank-Grade Security</span>
             <span><i class="fa fa-check-circle"></i> SEC Registered</span>
@@ -259,6 +259,14 @@
             <span><i class="fa fa-lock"></i> 256-bit Encryption</span>
         </div>
     </div>
+
+    <style>
+        .ve-counter-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+    </style>
 
     <section class="ve-counter-section">
     <div class="container">
@@ -275,13 +283,13 @@
                 <p>GNPA</p>
             </div>
             
-            <div class="ve-counter-item wow fadeInUp" data-wow-delay="300ms">
+            <div class="ve-counter-item wow fadeInUp" data-wow-delay="300ms" style="border: none;">
                 <i class="fa fa-globe"></i>
                 <strong>25-30%</strong>
                 <p>Profit Growth</p>
             </div>
             
-            <div class="ve-counter-item wow fadeInUp" data-wow-delay="400ms">
+            <div class="ve-counter-item wow fadeInUp d-none" data-wow-delay="400ms">
                 <i class="fa fa-trophy"></i>
                 <strong>NNPA</strong>
                 <p>NNPA</p>
